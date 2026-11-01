@@ -12,8 +12,10 @@
     />
     <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml" />
     <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Hanken+Grotesk:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
 
@@ -35,7 +37,7 @@
     <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/style-pop.css?v=2" rel="stylesheet" />
 
     <!-- =======================================================
   * Template Name: MyResume
@@ -92,9 +94,13 @@
 
     <!-- ======= Hero Section ======= -->
     <section id="hero" class="d-flex flex-column justify-content-center">
-      <div class="container" data-aos="zoom-in" data-aos-delay="100">
+      <div class="container hero-enter" data-aos="zoom-in" data-aos-delay="100">
         <h1>Ana Florencia Rueda</h1>
         <p>I'm <span class="typed" data-typed-items="Developer"></span></p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn-pop btn-pop--sun scrollto">See my work</a>
+          <a href="#contact" class="btn-pop scrollto">Say hello</a>
+        </div>
         <div class="social-links">
           <a href="https://github.com/florrueda" class="github" target="_blank"
             ><i class="bx bxl-github"></i
@@ -121,10 +127,14 @@
           <div class="row align-items-center">
             <div class="col-lg-4 d-flex justify-content-center mb-5 mb-lg-0">
               <div class="about-photo">
-                <img src="assets/img/foto_flor_2.jpg" class="img-fluid" alt="Ana Florencia Rueda" />
+                <img src="assets/img/foto flor.jpeg" class="img-fluid" alt="Ana Florencia Rueda" />
+                <div class="about-photo-badge">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span>Available for work</span>
+                </div>
               </div>
             </div>
-            <div class="col-lg-8 content">
+            <div class="col-lg-8 content glass-card">
               <h3>Web Developer &amp; Accountant</h3>
               <p class="about-bio">
                 Frontend Developer with 4+ years of hands-on experience building scalable web applications using Angular, RxJS, and NgRx. Strong background in financial auditing and Agile methodologies. Passionate about delivering high-performance UIs and continuously learning new technologies.
@@ -159,20 +169,6 @@
                   </ul>
                 </div>
               </div>
-              <div class="about-stats">
-                <div class="stat">
-                  <span class="stat-number">4+</span>
-                  <span class="stat-label">Years of experience</span>
-                </div>
-                <div class="stat">
-                  <span class="stat-number">10+</span>
-                  <span class="stat-label">Projects delivered</span>
-                </div>
-                <div class="stat">
-                  <span class="stat-number">2</span>
-                  <span class="stat-label">Professional degrees</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -189,7 +185,7 @@
           <div class="row skills-content">
             <div class="col-lg-6 col-md-6 mb-4">
               <div class="skill-category">
-                <h5>Languages &amp; Frameworks</h5>
+                <h3>Languages &amp; Frameworks</h3>
                 <div class="skill-tags">
                   <span class="skill-tag">HTML5</span>
                   <span class="skill-tag">CSS3</span>
@@ -204,7 +200,7 @@
             </div>
             <div class="col-lg-6 col-md-6 mb-4">
               <div class="skill-category">
-                <h5>Backend &amp; DevOps</h5>
+                <h3>Backend &amp; DevOps</h3>
                 <div class="skill-tags">
                   <span class="skill-tag">.NET</span>
                   <span class="skill-tag">Node.js</span>
@@ -219,7 +215,7 @@
             </div>
             <div class="col-lg-4 col-md-6 mb-4">
               <div class="skill-category">
-                <h5>Testing</h5>
+                <h3>Testing</h3>
                 <div class="skill-tags">
                   <span class="skill-tag">Cypress</span>
                   <span class="skill-tag">Jest</span>
@@ -231,7 +227,7 @@
             </div>
             <div class="col-lg-4 col-md-6 mb-4">
               <div class="skill-category">
-                <h5>UX/UI &amp; Design</h5>
+                <h3>UX/UI &amp; Design</h3>
                 <div class="skill-tags">
                   <span class="skill-tag">Figma</span>
                 </div>
@@ -239,7 +235,7 @@
             </div>
             <div class="col-lg-4 col-md-6 mb-4">
               <div class="skill-category">
-                <h5>Tools &amp; Methodologies</h5>
+                <h3>Tools &amp; Methodologies</h3>
                 <div class="skill-tags">
                   <span class="skill-tag">Git</span>
                   <span class="skill-tag">GitHub</span>
@@ -252,7 +248,7 @@
             </div>
             <div class="col-lg-12 mb-4">
               <div class="skill-category skill-category--ai">
-                <h5>AI &amp; Productivity</h5>
+                <h3>AI &amp; Productivity</h3>
                 <div class="skill-tags">
                   <span class="skill-tag">Claude Code</span>
                   <span class="skill-tag">GitHub Copilot</span>
@@ -315,21 +311,6 @@
                 </ul>
               </div>
               <div class="resume-item">
-                <h4>Junior Web Developer</h4>
-                <h5>April 2022 - Present</h5>
-                <p><em>2RR Design, Córdoba, Argentina</em></p>
-                <ul>
-                  <li>Design and develop responsive websites for small
-                    businesses.</li>
-                  <li>Manage domain and hosting setup, SEO
-                    optimization, and code versioning.</li>
-                  <li>
-                    Technologies: HTML5, CSS3, JavaScript (ES6+),
-                    Bootstrap, Git, Bitbucket.
-                  </li>
-                </ul>
-              </div>
-              <div class="resume-item">
                 <h4>Audit Senior</h4>
                 <h5>January 2020- November 2021</h5>
                 <p><em>Deloitte SA, Córdoba, Argentina</em></p>
@@ -344,233 +325,124 @@ PCAOB Auditing Standards.
               </div>
             </div>
           </div>
-          <div class="section-title">
-            <a
-              href="https://drive.google.com/file/d/1AnOTR6DLB_6We61UcQ4azok8hYIYFUp8/view?usp=drive_link"
-              target="_blank"
-              class="cv-link"
-              ><button class="cv-button">Download CV</button></a
-            >
-          </div>
         </div>
       </section>
 
       <!-- End Resume Section -->
 
       <!-- ======= Portfolio Section ======= -->
-      <section id="portfolio" class="portfolio section-bg">
+      <section id="portfolio" class="portfolio">
         <div class="container" data-aos="fade-up">
           <div class="section-title">
             <h2>Portfolio</h2>
           </div>
 
-          <div class="row">
-            <div
-              class="col-lg-12 d-flex justify-content-center"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <ul id="portfolio-flters">
-                <li data-filter="*" class="filter-active">All</li>
-                <li data-filter=".filter-proffesional">
-                  Professional Projects
-                </li>
-                <li data-filter=".filter-personal">Personal Projects</li>
-              </ul>
+          <!-- Generated by GitHub Copilot - Oct-31-2026 -->
+          <!-- To play a clip on hover, add <video class="video-card-media" src="..." muted loop playsinline preload="none"></video> after the <img> -->
+          <div class="works-group">
+            <p class="works-label">Professional</p>
+            <div class="works-gallery">
+              <a class="video-card" href="https://euroaviacion.com/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/euroaviacion.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Euro Aviación</h3>
+                    <p>Website</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://silegonline.com/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/silegonline.jpg" alt="" loading="lazy" style="object-position: left top" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Sileg Online</h3>
+                    <p>Website</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://digitalinvitation.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/invitacion_digital.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Wedding Invitation</h3>
+                    <p>Digital invitation</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://bingo-musical-eosin.vercel.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/bingo-musical.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Music Bingo</h3>
+                    <p>Web app</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
             </div>
           </div>
-          <!-- Portfolio Container-->
-          <div
-            class="row portfolio-container"
-            data-aos="fade-up"
-            data-aos-delay="200"
-          >
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-personal">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/english-practice.jpg" alt="English Practice" />
-                  <div class="portfolio-overlay">
-                    <a href="https://english-app-bice.vercel.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
+          <div class="works-group">
+            <p class="works-label">Personal</p>
+            <div class="works-gallery">
+              <a class="video-card" href="https://english-app-bice.vercel.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/english-practice.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>English Practice</h3>
+                    <p>Web app</p>
                   </div>
                 </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Personal</span>
-                  <h4>English Practice</h4>
-                  <div class="portfolio-tech">
-                    <span>Angular</span><span>TypeScript</span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://alkemy-reactchallenge-movies.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/alkemy_reactChallenge.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>AlkeFlix</h3>
+                    <p>Web app</p>
                   </div>
                 </div>
-              </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://final-front3.vercel.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/ctd_frontend3-final.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Frontend 3 CTD</h3>
+                    <p>Final project</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://htmlcssob.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/ob_finalproject_htmlcss.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Coinbase Landing</h3>
+                    <p>Landing page</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+              <a class="video-card" href="https://ctd-frontend-final.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <img class="video-card-media" src="assets/img/portfolio/ctd-frontend1-final.jpg" alt="" loading="lazy" />
+                <div class="video-card-info">
+                  <div class="video-card-glass">
+                    <h3>Frontend 1 CTD</h3>
+                    <p>Final project</p>
+                  </div>
+                </div>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
             </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-personal">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/bingo-musical.jpg" alt="Bingo Musical" />
-                  <div class="portfolio-overlay">
-                    <a href="https://bingo-musical-eosin.vercel.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Personal</span>
-                  <h4>Music Bingo</h4>
-                  <div class="portfolio-tech">
-                    <span>Angular</span><span>TypeScript</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-proffesional">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/euroaviacion.jpg" alt="Euro Aviación" />
-                  <div class="portfolio-overlay">
-                    <a href="https://euroaviacion.com/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Professional</span>
-                  <h4>Euro Aviación</h4>
-                  <div class="portfolio-tech">
-                    <span>Bootstrap</span><span>Sass</span><span>JavaScript</span><span>PHP</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-proffesional">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/silegonline.jpg" alt="Sileg Online" />
-                  <div class="portfolio-overlay">
-                    <a href="https://silegonline.com/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Professional</span>
-                  <h4>Sileg Online</h4>
-                  <div class="portfolio-tech">
-                    <span>Bootstrap</span><span>Sass</span><span>JavaScript</span><span>PHP</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-proffesional">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/invitacion_digital.jpg" alt="Digital Wedding Invitation" />
-                  <div class="portfolio-overlay">
-                    <a href="https://digitalinvitation.netlify.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Professional</span>
-                  <h4>Digital Wedding Invitation</h4>
-                  <div class="portfolio-tech">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-personal">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/alkemy_reactChallenge.jpg" alt="AlkeFlix" />
-                  <div class="portfolio-overlay">
-                    <a href="https://alkemy-reactchallenge-movies.netlify.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Personal</span>
-                  <h4>AlkeFlix</h4>
-                  <div class="portfolio-tech">
-                    <span>React</span><span>Axios</span><span>Bootstrap</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-personal">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/ctd_frontend3-final.jpg" alt="Frontend 3 Final Project" />
-                  <div class="portfolio-overlay">
-                    <a href="https://final-front3.vercel.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Personal</span>
-                  <h4>Frontend 3 — CTD Final Project</h4>
-                  <div class="portfolio-tech">
-                    <span>React</span><span>Axios</span><span>MUI</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-personal">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/ob_finalproject_htmlcss.jpg" alt="Landing Page Coinbase" />
-                  <div class="portfolio-overlay">
-                    <a href="https://htmlcssob.netlify.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Personal</span>
-                  <h4>Landing Page Coinbase</h4>
-                  <div class="portfolio-tech">
-                    <span>Bootstrap</span><span>Sass</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-personal">
-              <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/ctd-frontend1-final.jpg" alt="Frontend 1 Final Project" />
-                  <div class="portfolio-overlay">
-                    <a href="https://ctd-frontend-final.netlify.app/" target="_blank" class="portfolio-btn">
-                      <i class="bx bx-link-external"></i> Visit site
-                    </a>
-                  </div>
-                </div>
-                <div class="portfolio-body">
-                  <span class="portfolio-category">Personal</span>
-                  <h4>Frontend 1 — CTD Final Project</h4>
-                  <div class="portfolio-tech">
-                    <span>HTML</span><span>CSS</span><span>Figma</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
           </div>
-          <!--End Portfolio Container-->
         </div>
+        <!-- Kept outside .container: AOS transforms would break position: fixed -->
+        <div class="gallery-cursor" aria-hidden="true"></div>
       </section>
       <!-- End Portfolio Section -->
 
@@ -586,20 +458,20 @@ PCAOB Auditing Standards.
               <div class="info">
                 <div class="address">
                   <i class="bi bi-geo-alt"></i>
-                  <h4>Location:</h4>
+                  <h3>Location:</h3>
                   <p>Córdoba, Argentina</p>
                 </div>
 
                 <div class="email">
                   <i class="bi bi-envelope"></i>
-                  <h4>Email:</h4>
+                  <h3>Email:</h3>
                   <p>flor.rueda@gmail.com</p>
                 </div>
 
                 <div class="phone">
                   <i class="bi bi-phone"></i>
-                  <h4>Call:</h4>
-                  <p>+54 9 3513847800</p>
+                  <h3>Call:</h3>
+                  <p><a href="https://wa.me/5493513847800" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat (opens in a new tab)">+54 9 3513847800</a></p>
                 </div>
 
             </div>
@@ -690,13 +562,6 @@ PCAOB Auditing Standards.
           &copy; Copyright <strong><span>Ana Florencia Rueda</span></strong
           >. All Rights Reserved
         </div>
-        <div class="credits">
-          <!-- All the links in the footer should remain intact. -->
-          <!-- You can delete the links only if you purchased the pro version. -->
-          <!-- Licensing information: [license-url] -->
-          <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/ -->
-          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-        </div>
       </div>
     </footer>
     <!-- End Footer -->
@@ -713,13 +578,12 @@ PCAOB Auditing Standards.
     <script src="assets/vendor/aos/aos.js"></script>
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
     <script src="assets/vendor/typed.js/typed.min.js"></script>
     <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
     <script src="assets/vendor/php-email-form/validate.js"></script>
 
     <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=2"></script>
   </body>
 </html>

@@ -34,7 +34,6 @@ There are no build steps, no npm install, and no compilation required.
 | Bootstrap 5.2.3 | Grid, layout, responsive breakpoints |
 | AOS | Scroll-triggered animations (`data-aos` attributes on elements) |
 | GLightbox | Lightbox for portfolio images |
-| Isotope | Portfolio grid filtering by category |
 | Typed.js | Hero section typing animation |
 | Swiper | Carousel/slider (testimonials section) |
 | PureCounter | Animated stat counters |
@@ -46,9 +45,9 @@ There are no build steps, no npm install, and no compilation required.
 
 Navigation uses anchor links (`#hero`, `#about`, `#resume`, `#portfolio`, `#contact`). Active link highlighting is driven by scroll position in `main.js`.
 
-## Portfolio filtering
+## Portfolio gallery
 
-Portfolio items use `data-filter` attributes that map to Isotope filter buttons. To add a new category, add the filter button in the `.portfolio-filters` list and set the matching `filter-*` class on the portfolio item `<div>`.
+Projects are `<a class="video-card">` links grouped in `.works-group` rows (Professional / Personal), styled after the v0 "hover video cards" template: grayscale cards that expand and turn color on hover, with a glass caption and a white-dot custom cursor. A card may add `<video class="video-card-media" muted loop playsinline>` after its `<img>`; it plays while hovered.
 
 ## Deployment
 
