@@ -47,7 +47,7 @@ Navigation uses anchor links (`#hero`, `#about`, `#resume`, `#portfolio`, `#cont
 
 ## Portfolio gallery
 
-Projects are `<a class="video-card">` links grouped in `.works-group` rows (Professional / Personal), styled after the v0 "hover video cards" template: grayscale cards that expand and turn color on hover, with a glass caption and a white-dot custom cursor. A card may add `<video class="video-card-media" muted loop playsinline>` after its `<img>`; it plays while hovered.
+Projects are `<a class="video-card">` links grouped in `.works-group` rows (Professional / Invitations / Personal), styled after the v0 "hover video cards" template: grayscale cards that expand and turn color on hover, with a glass caption and a white-dot custom cursor. A card may add `<video class="video-card-media" muted loop playsinline>` after its `<img>`; it plays while hovered.
 
 ## Deployment
 
